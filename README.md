@@ -1,0 +1,1 @@
+EZSKU is a full-stack bulk trading e-commerce platform designed to manage large-scale product listings, category management, and order processing. The platform includes a powerful admin panel and a robust backend system to handle real-time operations efficiently.
